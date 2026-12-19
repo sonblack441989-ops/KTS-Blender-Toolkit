@@ -1,0 +1,28 @@
+# SKILL: CHAY 6 GIAI DOAN BLENDER MCP
+# Cach dung: Dan vao Claude khi bat dau lam viec
+
+Tiep tuc du an nha9x10 qua Blender MCP. KHONG hoi lai.
+
+QUYET DINH DA CHOT:
+1. Doi LOT_9x10 ve tam (0,5,0) - location.y += 5
+2. Vach A, D chay den Y=9.8
+3. Doi ten T1_TUONG_SAI → T1_TUONG_PHAI
+4. Cua trong (PN1, thang, WC): them lanh-to cao 2.1m. Cua chinh 2.5m
+5. WC1 giu nguyen 4.06 m²
+
+6 GIAI DOAN:
+GĐ1: Tang 2 + ban cong
+GĐ2: Tum + mai
+GĐ3: Vat lieu + cua
+GĐ4: Ngoai canh (cay that, duong, hang rao, den duong)
+GĐ5: Anh sang + camera (toi thieu 6 goc: mat tien, hau, 2 phoi canh, noi that, tren cao)
+GĐ6: Chot + kiem tra + xuat danh sach
+
+MOI GD xong: chay exec(open(r"F:\Projects\Nha9x10\auto_save.py").read())
+
+LUU TRU:
+- File chinh: H:\Blender3D\DuAn\Nha9x10\3D\nha9x10.blend
+- Backup: H:\Backup\Nha9x10\ (ten co hau to gio)
+- TUYET DOI khong luu vao o C
+
+CUOI CUNG: chay exec(open(r"F:\Projects\Nha9x10\auto_render.py").read())

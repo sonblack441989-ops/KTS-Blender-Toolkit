@@ -1,0 +1,8 @@
+# 08b: DINH CHINH NHAN SAO CHO KHON (Tay Tu) - THAM KHAO
+Nhom tot/xau KHONG doi: Tay Tu tot={DongBac,Tay,TayNam,TayBac}, xau={Nam,Bac,Dong,DongNam}.
+Nhan sao pho bien cho Khon (nhieu bang):
+  SinhKhi=DongBac, ThienY=Tay, DienNien=TayBac, PhucVi=TayNam
+  TuyetMen=Bac, NguQuy=DongNam, LucSat=Nam, HoaHai=Dong
+LUU Y: nhan sao khac nhau giua cac truong phai; chi dung nhan sau khi thay phong thuy xac nhan.
+Ket luan tot/xau (dung de doi cua/bep/WC) van dung theo nhom, khong phu thuoc nhan.
+LUU Y KY THUAT: khi exec script, dung exec(open(path, encoding='utf-8').read()) de tranh BOM/encoding.

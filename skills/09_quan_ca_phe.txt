@@ -1,0 +1,11 @@
+# SKILL 09: QUAN CA PHE / SHOWROOM / SHOP
+Tham so: dien tich, phong cach (industrial/minimal/tropical/vintage), mau thuong hieu.
+BO CUC:
+- Quay bar chu L (cao 0.9m, mat da/inox), may pha ca phe, bon rua
+- Ban ghe: cum 2-4 cho, loi di >=1.2m
+- Bien hieu: chu noi + den LED backlight (emission)
+- Trang tri: cay xanh, tranh, ke sach, den tha tran
+ANH SANG: am 3000K, den tha over quay, den ray trep tranh, HDRI cua kinh
+VAT LIEU: go am + kim loai den + be tong + kinh (dung skill 10)
+CAMERA: 3 goc (toan canh, quay bar, goc ghe ngoi) + 1 flythrough
+RENDER: dung 16 (anh san pham khong gian + video 15s)

@@ -1,0 +1,13 @@
+# SKILL 16: ANH SAN PHAM + VIDEO MARKETING
+A. ANH SAN PHAM (studio):
+- Nen trang/gradient (world + backdrop plane), 3-point lighting (key/fill/rim)
+- Lens 85mm DOF f/2.8, turntable 360 (empty parent xoay 360 trong 120 frame)
+- Xuat PNG 16-bit + MP4 turntable
+B. VIDEO FLYTHROUGH (kien truc):
+- Camera bezier vong quanh nha 15s @30fps, lens 35, MP4 H264 12Mbps
+C. VIDEO TU ANH THAT (marketing, ffmpeg - KHONG can Blender):
+- Ken Burns (zoompan) + crossfade (xfade) + nhac nen
+- Lenh mau:
+  ffmpeg -loop 1 -t 4 -i img1.jpg -loop 1 -t 4 -i img2.jpg -i nhac.mp3 -filter_complex "[0:v]zoompan=z='zoom+0.001':d=120:s=1920x1080[v0];[1:v]zoompan=z='zoom+0.001':d=120:s=1920x1080[v1];[v0][v1]xfade=transition=fade:duration=1:offset=3[v]" -map "[v]" -map 2:a -shortest -c:v libx264 -crf 18 out.mp4
+- Neu chua co ffmpeg → tai portable ve F:\ffmpeg\ (skill 18)
+D. SLIDESHOW NHANH: ffmpeg -framerate 1/3 -i img%02d.jpg -c:v libx264 -r 30 -pix_fmt yuv420p out.mp4

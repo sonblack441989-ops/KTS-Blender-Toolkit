@@ -1,0 +1,11 @@
+# SKILL 19: DOLLHOUSE / CAT CANH (tai tao anh mau A)
+Muc tieu: nhin xuyen 2 tang, thay noi that tung phong, mép sàn đen.
+CACH:
+1. Tao collection "CAT_CANH". An (hide_render) tuong mat tien + mai + tum de lo noi that.
+   Hoac boolean: cube tru nua truoc nha.
+2. Giu tuong hong + tuong sau + san. To mép sàn (T1_SAN,T2_SAN) vat lieu DEN (0.02) tao duong phân tầng nhu anh A.
+3. Camera: truoc mat tien, lens 40-50, vi tri (0,-24,4.5), nhin +Y, shift_y de lay du 2 tang.
+   Hoac ortho scale ~12 cho dollhouse phang.
+4. Noi that phai day du ca 2 tang (dung skill 06/09): sofa go, giuong, bep den+LED vang, tranh, cay.
+5. Anh sang: downlight + hat tran am (skill 20).
+6. Render 1920x1080 (hoac 2:1), AgX, bloom nhe (skill 24).

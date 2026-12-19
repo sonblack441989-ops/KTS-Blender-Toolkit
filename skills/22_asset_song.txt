@@ -1,0 +1,10 @@
+# SKILL 22: ASSET SONG - NGUOI / XE / CAY / BE BOI
+NGUON (mien phi): BlenderKit (addon), Poly Haven models, Sketchfab CC, ambientCG.
+THU MUC: assets\{people,cars,plants,pool}
+QUY TAC DAT:
+- Cay: goc nha + loi vao + quanh be + goc phong khach (2-6 cay, that, khong hinh non).
+- Nguoi: 1-3, cao 1.7m, dang dung/di, dat o loi vao/phong khach/be (tao su song).
+- Xe: 1-2 o san/doxe, dung ti le that (4.5m).
+- Be boi: san sau/hong, dung skill 21.
+TOI UU GTX1650: decimate/proxy asset nang; nguoi<=3, xe<=2, cay<=6.
+IMPORT: File>Append/Import (.blend/.glb/.fbx); scale dung ti le that.

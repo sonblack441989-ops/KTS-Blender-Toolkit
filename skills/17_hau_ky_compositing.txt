@@ -1,0 +1,7 @@
+# SKILL 17: HAU KY COMPOSITING (BLENDER COMPOSITOR)
+Node chain: RenderLayers → Glare(FOG_GLOW, threshold 1, size 7) → Color Balance (lift/gamma/gain nhe) → Lens Distortion (0.01) → Vignette (ellipse mask blur) → Sharpen (filter) → Composite + File Output
+- Bloom nhe cho den LED/emission
+- Vignette nhe tap trung chu the
+- Color grade: am cho noi that, lanh cho ngoai that
+- Xuat: PNG 16-bit (anh) + MP4 H264 crf 18 (video)
+- Neu can nang cao: xuat EXR multilayer → grade ngoai (tuy chon)

@@ -1,0 +1,20 @@
+# SKILL: KHOI TAO DU AN BLENDER MOI
+# Cach dung: Copy toan bo, dan vao Claude Project "KTS Da Nang"
+
+Toi muon tao du an Blender moi. Day la thong tin:
+- Ten du an: [DIEN TEN]
+- Kich thuoc dat: [VD: 9x10m]
+- So tang: [VD: 3 tang + tum]
+- Phong cach: [VD: Nha pho hien dai]
+- Huong nha: [VD: Chinh Bac]
+- Tuoi gia chu: [VD: 1989 - Ky Ty]
+
+Yeu cau:
+1. Tao file .blend moi, luu vao H:\Blender3D\DuAn\[TEN]\3D\[TEN].blend
+2. Thiet ke theo phong thuy bat trach cho tuoi [TUOI]
+3. Tao LOT dat, tuong bao, nha tang 1
+4. Dat camera mac dinh (mat tien, hau, phoi canh)
+5. Chay auto_save.py de bat tu dong luu
+6. Luu + backup vao H:\Backup\[TEN]\
+
+Khong hoi lai, chay tuan tu tu GĐ1 den GĐ6.

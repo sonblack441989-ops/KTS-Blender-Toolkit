@@ -1,0 +1,8 @@
+# SKILL 25: HOC THEO ANH MAU (style match)
+Khi user upload ANH MAU:
+1. PHAN TICH anh: bang mau, nhiet mau anh sang, vat lieu (go/da/gach/kinh), loai camera (lens/cao/goc), bo cuc, dao cu (cay/tranh/nguoi/quat), kieu tran (cove/ray/downlight), do bong san.
+2. LIET KE thanh bang thong so cu the.
+3. AP DUNG vao scene Blender (dung skill 10,13,14,19,20,23).
+4. RENDER thu (samples 128 nhanh) → TU SO SANH voi anh mau → chinh → render final (256).
+5. Chi giao khi dat hoac hon anh mau theo skill 24.
+ANH MAU HIEN TAI: A=dollhouse 2 tang go am; B=hanh lang san bong LED cove quat den.

@@ -1,0 +1,242 @@
+# ═══════════════════════════════════════════════════════════════════
+# SKILL 08: PHONG THUY TOAN DIEN (Am trach + Duong trach + Tu dong)
+# Tu chua toan bo kien thuc - Claude doc la chay duoc, khong can hoi
+# ═══════════════════════════════════════════════════════════════════
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 1: DUONG TRACH - BAT TRACH (8 cung menh + 8 huong)
+# ═══════════════════════════════════════════════════════════════════
+
+## 1.1 CONG THUC TINH CUNG MENH
+- Lay 2 so cuoi nam sinh (VD: 1989 → 89)
+- Nam: (100 - 2soCuoi) chia 9, lay so du. Du=0 → 9.
+- Nu:  (2soCuoi + 5) chia 9, lay so du. Du=0 → 9.
+- Du=5: Nam→cung 2 Khon, Nu→cung 8 Can.
+
+## 1.2 8 CUNG MENH + TINH + MENH
+1=Khan(Thuy,Dong)  2=Khon(Tho,Tay)    3=Chan(Moc,Dong)
+4=Ton(Moc,Dong)    6=Can(Kim,Tay)     7=Doai(Kim,Tay)
+8=Can(Tho,Tay)     9=Ly(Hoa,Dong)
+Dong Tu: 1,3,4,9 | Tay Tu: 2,6,7,8
+
+## 1.3 BANG HUONG TOT/XAU
+Dong Tu (1,3,4,9):
+  Tot:    Bac=SinhKhi, Nam=ThienY, Dong=DienNien, DongNam=PhucDuc
+  Xau:    TayBac=TuyetMen, Tay=NguQuy, TayNam=LucSat, DongBac=HoaHai
+Tay Tu (2,6,7,8):
+  Tot:    DongBac=SinhKhi, Tay=ThienY, TayNam=DienNien, TayBac=PhucDuc
+  Xau:    Nam=TuyetMen, Bac=NguQuy, Dong=LucSat, DongNam=HoaHai
+
+## 1.4 BANG TRA NAM SINH 1940-2010 (Nam)
+1940→3Chan 1941→2Khon 1942→1Khan 1943→9Ly 1944→8Can 1945→7Doai 1946→6Can 1947→5Khon 1948→4Ton 1949→3Chan
+1950→3Chan 1951→2Khon 1952→1Khan 1953→9Ly 1954→8Can 1955→7Doai 1956→6Can 1957→5Khon 1958→4Ton 1959→3Chan
+1960→7Doai 1961→6Can 1962→5Khon 1963→4Ton 1964→3Chan 1965→2Khon 1966→1Khan 1967→9Ly 1968→8Can 1969→7Doai
+1970→6Can 1971→5Khon 1972→4Ton 1973→3Chan 1974→2Khon 1975→1Khan 1976→9Ly 1977→8Can 1978→7Doai 1979→6Can
+1980→5Khon 1981→4Ton 1982→3Chan 1983→2Khon 1984→1Khan 1985→9Ly 1986→8Can 1987→7Doai 1988→6Can 1989→5Khon
+1990→4Ton 1991→3Chan 1992→2Khon 1993→1Khan 1994→9Ly 1995→8Can 1996→7Doai 1997→6Can 1998→5Khon 1999→4Ton
+2000→3Chan 2001→2Khon 2002→1Khan 2003→9Ly 2004→8Can 2005→7Doai 2006→6Can 2007→5Khon 2008→4Ton 2009→3Chan
+2010→2Khon
+
+## 1.5 BANG TRA NAM SINH 1940-2010 (Nu)
+1940→6Can 1941→7Doai 1942→8Can 1943→9Ly 1944→1Khan 1945→2Khon 1946→3Chan 1947→4Ton 1948→5Can(D) 1949→6Can
+1950→6Can 1951→7Doai 1952→8Can 1953→9Ly 1954→1Khan 1955→2Khon 1956→3Chan 1957→4Ton 1958→5Can(D) 1959→6Can
+1960→2Khon 1961→3Chan 1962→4Ton 1963→5Can(D) 1964→6Can 1965→7Doai 1966→8Can 1967→9Ly 1968→1Khan 1969→2Khon
+1970→1Khan 1971→2Khon 1972→3Chan 1973→4Ton 1974→5Can(D) 1975→6Can 1976→7Doai 1977→8Can 1978→9Ly 1979→1Khan
+1980→9Ly 1981→1Khan 1982→2Khon 1983→3Chan 1984→4Ton 1985→5Can(D) 1986→6Can 1987→7Doai 1988→8Can 1989→4Ton
+1990→5Can(D) 1991→6Can 1992→7Doai 1993→8Can 1994→9Ly 1995→1Khan 1996→2Khon 1997→3Chan 1998→4Ton 1999→5Can(D)
+2000→6Can 2001→7Doai 2002→8Can 2003→9Ly 2004→1Khan 2005→2Khon 2006→3Chan 2007→4Ton 2008→5Can(D) 2009→6Can
+2010→7Doai
+(D)=Dong menh, khong co (D)=Tay menh
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 2: DUONG TRACH - HUYEN KHONG PHI TINH (Van 9: 2024-2043)
+# ═══════════════════════════════════════════════════════════════════
+
+## 2.1 VAN HIEN TAI: VAN 9 (2024-2043)
+- Sao 9 (Hoa) la Vang tinh, tot nhat trong Van 9
+- Sao 1 (Thuy) la Tuong tinh, se thinh o Van 1 (2044-2063)
+- Sao 2,3,5,7 la sinh khi, hung tinh
+
+## 2.2 9 SAO PHI TINH + Y NGHIA
+1 Bach Thuy: Tai loc, danh vang (tot)
+2 Hac Tho: Benh tat (xau)
+3 Bich Moc: Khau thi, tranh chap (xau)
+4 Luc Moc: Van xuong, hoc hanh (tot)
+5 Hoang Tho: Tai hoa nhat (xau nhat)
+6 Bach Kim: Quyen luc, tai loc (tot)
+7 Xac Kim: Dao tac, mat cua (xau)
+8 Bach Tho: Tai loc thinh vuong (tot - Vang tinh Van 8)
+9 Tu Hoa: Hanh phuc, danh vong (tot - Vang tinh Van 9)
+
+## 2.3 CACH TINH PHI TINH NAM (2024-2043)
+Cong thuc: Tong 2 so cuoi nam duong lich, rut gon 1 chu so.
+  Nam: 11 - so_do = phi_tinh_nam (mod 9, 0→9)
+  Nu:  4 + so_do = phi_tinh_nu (mod 9, 0→9)
+
+### Phi tinh nam 2024-2035:
+2024→3  2025→2  2026→1  2027→9  2028→8  2029→7  2030→6  2031→5  2032→4  2033→3  2034→2  2035→1
+### Phi tinh nu 2024-2035:
+2024→6  2025→7  2026→8  2027→9  2028→1  2029→2  2030→3  2031→4  2032→5  2033→6  2034→7  2035→8
+
+## 2.4 PHOI HOP BAT TRACH + PHI TINH
+- Huong tot Bat Trach + sao tot Phi Tinh = CAT (rat tot)
+- Huong tot Bat Trach + sao xau Phi Tinh = BINH (tam duoc)
+- Huong xau Bat Trach + sao tot Phi Tinh = BINH (tam duoc)
+- Huong xau Bat Trach + sao xau Phi Tinh = HUNG (rat xau, tranh)
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 3: DUONG TRACH TAM YEU (Mon - Chu - Tao)
+# ═══════════════════════════════════════════════════════════════════
+
+3 yeu to quyet dinh cat hung cua nha:
+1. MON (Cua chinh): Nap khi, quyet dinh 70% cat hung
+   - Phai o huong tot cua chu nha
+   - Khong doi dien thang voi cua sau (xuyen tam sat)
+   - Khong doi dien thang voi cau thang
+2. CHU (Phong chu/phong ngu): Noi an nghi
+   - Giuong dat o cung tot cua chu nha
+   - Dau giuong quay ve huong tot
+3. TAO (Bep): Duong duong suc khoe
+   - "Toa hung huong cat": dat o huong xau, nhin ve huong tot
+   - Khong dat bep doi dien cua nha ve sinh
+   - Khong dat bep duoi dam nuoc (bon rua)
+
+Phoi hop Mon-Chu-Tao:
+- Mon Chu cung menh: rat tot
+- Mon Tao cung menh: tot
+- Chu Tao cung menh: tot
+- Ca 3 khac menh: xau
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 4: LOAN DAU (HINH THE BEN NGOAI)
+# ═══════════════════════════════════════════════════════════════════
+
+4 linh thu (nhin tu trong nha ra):
+- Tien (truoc/Chu Tuoc): minh duong, khoang trong, nuoc → tai loc
+- Hau (sau/Huyen Vu): nui, cao trinh → nhan dinh
+- Ta (trai/Thanh Long): cao hon, dong → quy nhan
+- Huu (phai/Bach Ho): thap hon, tinh → tranh sat
+
+Sat khi ben ngoai can tranh:
+- Lo cham sat: con duong thang xuyen vao cua
+- Giac bach sat: goc nha, goc tuong chieu vao
+- Thien trach sat: 2 nha cao ke ben, nha minh o giua thap
+- Phan cong sat: song, duong cong om vao nha (tot) hay cong ra (xau)
+- Co am sat: nghia dia, benh vien, chua chiền gan nha
+
+Hoa giai:
+- Cay xanh, tuong rao che sat
+- Guong bat quan (ngoai cua)
+- Chuong gio, qua cau thuy tinh
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 5: AM TRACH CO BAN (MO MA)
+# ═══════════════════════════════════════════════════════════════════
+
+## 5.1 NGUYEN TAC CHON DAT
+- Dat cao rao, thoang, tho mat
+- Truoc co nuoc (song, ho), sau co nua (nui, doi)
+- Thanh Long (trai) cao hon Bach Ho (phai)
+- Tranh dat thung lung, am thap, gan nghia trang cu
+
+## 5.2 HUONG MO THEO TUOI (Bat Trach Am)
+- Dong menh: uu tien Bac, Nam, Dong, Dong Nam
+- Tay menh: uu tien Dong Bac, Tay, Tay Nam, Tay Bac
+- Tranh huong Tuyet Men cua nguoi mat
+
+## 5.3 NGAY GIO DONG THO/CAI TAO
+- Chon ngay hoang dao, gio tot
+- Tranh ngay tam nuong, sat chu
+- Nguoi dong tho hop menh voi chu nha
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 6: THUAT TOAN TU DONG CHAN DOAN (CHO BLENDER MCP)
+# ═══════════════════════════════════════════════════════════════════
+
+## 6.1 INPUT
+- nam_sinh, gioi_tinh (bat buoc)
+- nam_hien_tai (mac dinh 2026)
+
+## 6.2 BUOC 1: TU DOC MODEL BLENDER
+- Goi list_objects() hoac get_scene_info()
+- Tim cac object:
+  + Cua chinh: ten chua "CUA_CHINH" hoac vi tri mat tien
+  + Ban cong: ten chua "BANCONG"
+  + Phong: P_KHACH, P_PN1, P_BEP_AN, P_WC1, P_THANG_HALL
+  + Tuong: T1_TUONG_*, T2_*
+- Tinh tam nha: trung binh toa do tat ca tuong T1_
+- Tinh huong mat tien:
+  + Vector = toa_do_cua_chinh - tam_nha
+  + Chuan hoa, map sang 8 huong:
+    -Y=Nam, +Y=Bac, +X=Dong, -X=Tay
+    +X-Y=DongNam, -X-Y=TayNam, +X+Y=DongBac, -X+Y=TayBac
+
+## 6.3 BUOC 2: TU TINH CUNG MENH
+- Tra bang 1.4 hoac 1.5 theo nam_sinh + gioi_tinh
+- Xac dinh Dong/Tay Tu menh
+
+## 6.4 BUOC 3: TU TINH PHI TINH NAM
+- Theo bang 2.3, lay phi_tinh_nam cua nam_hien_tai
+- Xac dinh sao tot/xau nam nay
+
+## 6.5 BUOC 4: TU DOI CHEU VI TRI
+Voi moi phong, tinh huong so voi tam nha → map huong:
+- Cua chinh: PHAI huong tot (uu tien SinhKhi)
+- Phong khach: huong tot (SinhKhi/DienNien)
+- Phong ngu: huong tot (ThienY)
+- Bep: o huong xau, nhin ve huong tot
+- WC: huong xau
+- Ban tho: huong tot, o vi tri cao (tum)
+- Cau thang: khong giua nha, khong doi dien cua
+
+## 6.6 BUOC 5: TU DE XUAT + TU AP DUNG
+Voi moi vi tri ✗:
+- Tinh vi tri moi o huong tot gan nhat
+- Goi Blender MCP: update_object() de di chuyen/xoay
+- Backup truoc khi sua
+
+## 6.7 BUOC 6: TU LUU + BAO CAO
+- save_file("H:\\Blender3D\\DuAn\\Nha9x10\\3D\\nha9x10.blend")
+- Copy backup sang H:\\Backup\\Nha9x10\\nha9x10_PT_[timestamp].blend
+- In bao cao truoc/sau
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 7: LENH BLENDER MCP CU THE
+# ═══════════════════════════════════════════════════════════════════
+
+- list_objects() → lay tat ca object
+- get_object(name) → lay thong tin 1 object
+- update_object(name, location=[x,y,z]) → di chuyen
+- update_object(name, rotation=[rx,ry,rz]) → xoay (radian)
+- create_object(type, name, location, rotation) → tao moi
+- delete_object(name) → xoa
+- save_file(filepath) → luu
+- get_scene_info() → thong tin scene
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 8: XU LY TRUONG HOP DAC BIET
+# ═══════════════════════════════════════════════════════════════════
+
+1. Nha pho mat tien hep: xoay cua lech 15-30 do ve huong tot
+2. WC khong the doi (ong nuoc): dung guong, cay xanh hoa giai
+3. Bep khong the doi: xoay huong nguoi nau, bep dien thay bep ga
+4. Ban tho chua co: tao o tum, huong tot
+5. Cua chinh o TuyetMen: them binh phong, guong bat quan
+6. Cau thang giua nha: dat cay, binh phong chan
+
+# ═══════════════════════════════════════════════════════════════════
+# PHAN 9: QUY TRINH CHAY DAY DU (KHONG HOI)
+# ═══════════════════════════════════════════════════════════════════
+
+Input: nam_sinh, gioi_tinh, [nam_hien_tai=2026]
+
+1. TU CHAN DOAN HUONG NHA tu Blender
+2. TU TINH CUNG MENH + Dong/Tay Tu
+3. TU TINH PHI TINH NAM 2026
+4. TU DOI CHEU 6 vi tri (Mon, Chu, Tao, WC, Ban tho, Cau thang)
+5. TU DE XUAT dieu chinh cho tung vi tri ✗
+6. TU AP DUNG (backup truoc, roi di chuyen/xoay)
+7. TU LUU + backup
+8. BAO CAO cuoi cung (bang truoc/sau + giai thich ngan)
+
+Neu vi tri nao khong the doi → de xuat giai phap hoa giai (guong, cay, binh phong).

@@ -1,0 +1,11 @@
+# SKILL 34: TU PHUC HOI LOI (chan doan + tu sua, khong hoi user)
+Truoc moi phien: chay blender -b --python-expr "print('PING')" de kiem tra.
+LOI → CACH TU SUA:
+- Mat MCP / khong thay scene → bao user bam Connect + bat Connector; cho 10s roi thu lai
+- SyntaxError U+FEFF (BOM) → ghi lai file .py bang UTF-8 KHONG BOM roi exec lai (encoding='utf-8')
+- Tran VRAM / CUDA error → ha samples 256→128, resolution→1280x720, bat tile; thu lai
+- File lock / cannot open → bao user DONG Blender GUI; thu lai
+- Cannot render no camera → tao camera tam (15,-15,12) TRACK_TO tam nha; render tiep
+- Thieu object/vat lieu → goi skill tao (02/06/10) bo sung roi tiep tuc
+- Het quota → ghi tien do vao TONG_KET_DU_AN.txt ([x]/[ ]) + hen gio resume; KHONG mat viec
+Sau moi lan sua: bao "[DA SUA] <loi>" roi tiep tuc pipeline.

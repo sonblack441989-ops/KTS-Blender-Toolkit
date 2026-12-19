@@ -1,0 +1,8 @@
+# SKILL 32: BOOTSTRAP DA DU AN (dung cho MOI du an, khong chi Nha9x10)
+Input: ten_du_an, loai (nha/cafe/noi that/tran/vach tho), kich_thuoc.
+1. Tao thu muc: F:\Projects\<ten>\{skills,render,video,assets}, H:\Blender3D\DuAn\<ten>\3D\, H:\Backup\<ten>\
+2. Copy 4 script mau (auto_save, auto_render, auto_interior, fix_geometry) tu Nha9x10
+   → thay the chuoi "Nha9x10" thanh <ten> va duong dan H:\...\Nha9x10\ thanh H:\...\<ten>\
+3. Tao TONG_KET_DU_AN.txt + KICKOFF.txt rieng cho <ten> (tien do ban dau = chua lam)
+4. TUYET DOI khong dung o C.
+5. Bao: "Du an <ten> san sang, dung 00_MASTER de chay."

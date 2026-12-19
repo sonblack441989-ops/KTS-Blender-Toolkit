@@ -1,0 +1,9 @@
+# SKILL 15: NGOAI CANH THAT (cay/duong/xe/nguoi/context)
+NGUYEN TAC: KHONG dung hinh non lam cay. Dung asset that:
+- Cay: import .glb/.blend tu assets\models, hoac BlenderKit (skill 18)
+- Co: texture grass PBR + displacement nhe (skill 10)
+- Duong: asphalt PBR + via he + vach ke
+- Context: nha lan can khoi don gian (boi canh), xe/nguoi (asset, tuy chon)
+- Bau troi: HDRI that (skill 13)
+BO CUC: cay 2 ben + tien canh, loi dan vao cua, hang rao/cong
+LUU Y GTX1650: gioi han so asset nang (cay <=6, nguoi <=4), dung proxy/decimate

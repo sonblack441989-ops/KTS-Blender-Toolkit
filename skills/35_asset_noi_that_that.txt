@@ -1,0 +1,37 @@
+# SKILL 35: ASSET NOI THAT THAT (dat 60% anh mau)
+NGUON MIEN PHI (tai 1 lan, dung mai mai):
+1. 3dsky.org (free tier): 3 model/ngay, chat luong cao
+   - Tim kiem: "sofa", "bed", "dining table", "TV stand", "bookshelf"
+   - Tai file .3ds/.max/.obj → import Blender
+2. dimensiva.com: model free, khong gioi han
+3. blendermarket.com: free section
+4. sketchfab.com: filter "downloadable" + "CC0"
+
+THU MUC: F:\Projects\Nha9x10\assets\interior\
+   ├─ sofa\
+   ├─ bed\
+   ├─ table\
+   ├─ chair\
+   ├─ TV_stand\
+   ├─ bookshelf\
+   └─ decoration\ (hoa, sach, den ban)
+
+IMPORT VAO BLENDER:
+- File > Import > chon dinh dang (.obj/.fbx/.gltf)
+- Scale dung ti le that (1 Blender unit = 1m)
+- Dat vi tri theo phong:
+  + Phong khach: sofa (0,3,0), TV stand (-2.5,2.5,0), bookshelf (2,2,0)
+  + Phong ngu: giuong (-2,7,4), tu quan ao (2,7,4), ban lam viec (2,8,4)
+  + Bep: tu bep (2,6,0), ban an (0,5,0), 4 ghe quanh ban
+
+VAT LIEU PBR:
+- Moi model phai co texture BaseColor + Roughness + Normal
+- Neu model khong co texture → gan texture tu assets\textures\ (skill 10)
+- Go: rough 0.4-0.6, anisotropic 0.3
+- Vai: rough 0.9, bump nhe
+- Kim loai: metallic 1, rough 0.2-0.4
+
+LUU Y GTX1650:
+- Gioi han 15-20 model chi tiet/scene (tran VRAM)
+- Dung Decimate modifier cho model nang (>100k polygons)
+- Render samples 128-256 (khong the 512+)

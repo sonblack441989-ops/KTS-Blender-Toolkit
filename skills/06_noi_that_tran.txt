@@ -1,0 +1,66 @@
+# SKILL: NOI THAT + TRAN NHA
+# Cach dung: Copy toan bo, dan vao Claude sau khi da ve xong vo nha
+
+Toi muon thiet ke noi that + tran nha cho du an nha9x10.
+
+QUYET DINH:
+- Phong cach: Hien dai, sang trong vua phai
+- Mau chu dao: Trang, kem, go nau nhat
+- Tran nha: Giat cap 2 cap (phong khach), tran phang (phong ngu), tran nhom (bep+WC)
+
+YEU CAU:
+
+1. TRAN NHA (cao 2.8m tu san):
+   - Phong khach: Tran thach cao giat cap 2 cap, led am tran
+   - Phong ngu: Tran phang, son trang
+   - Bep + WC: Tran nhom van cao
+   - Hanh lang: Tran phang
+
+2. NOI THAT PHONG KHACH (tang 1):
+   - Sofa chu L (mau be)
+   - Ban tra go (1.2m x 0.6m)
+   - Ke TV treo tuong
+   - Tham lot san go
+
+3. NOI THAT BEP (tang 1):
+   - Tu bep chu L (tren + duoi)
+   - Mat da granit
+   - Ban an 4 ghe
+   - Tu lanh, may giat
+
+4. NOI THAT PHONG NGU (tang 2):
+   - Giuong doi 1.6m
+   - Tu quan ao 2 canh
+   - Ban lam viec + ghe
+   - Tab dau giuong
+
+5. NOI THAT WC:
+   - Bon cau
+   - Lavabo + guong
+   - Vo sen dung
+
+6. ANH SANG NOI THAT:
+   - Den am tran LED (tran giat cap)
+   - Den chum phong khach
+   - Den led dai (gián tiep)
+   - Den ngu (phong ngu)
+
+7. VAT LIEU:
+   - San go cong nghiep ( phong khach, phong ngu)
+   - Gach men 60x60 (bep, WC, hanh lang)
+   - Tuong son trang kem
+   - Go tu nhien (noi that)
+
+THU TU THUC HIEN:
+GĐ1: Tran nha (tat ca phong)
+GĐ2: San nha (gach + go)
+GĐ3: Noi that phong khach
+GĐ4: Noi that bep
+GĐ5: Noi that phong ngu (tang 2)
+GĐ6: Noi that WC
+GĐ7: Anh sang noi that
+GĐ8: Kiem tra + luu
+
+MOI GD xong: chay exec(open(r"F:\Projects\Nha9x10\auto_save.py").read())
+
+SAU KHI XONG: chay exec(open(r"F:\Projects\Nha9x10\auto_interior.py").read())

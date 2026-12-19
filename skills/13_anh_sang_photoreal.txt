@@ -1,0 +1,14 @@
+# SKILL 13: ANH SANG PHOTOREAL (HDRI + AgX + IES)
+WORLD:
+- Dung HDRI that trong assets\hdri (sky/outdoor/interior). Strength 1.0
+- Neu chua co HDRI → Sky Texture (Nishita) + sun, ghi ro "can HDRI that"
+SUN: energy 3-5, angle 0.5° (bong sac), goc 45-60°
+INTERIOR:
+- Den AREA cho cua so (portal), den POINT/IES cho den tha, LED strip emission
+- Nhiet mau: khach 3500K, ngu 2700K, bep 4000K, tho 2700K
+COLOR MANAGEMENT (QUAN TRONG cho "nhu that"):
+- view_transform='AgX', look='AgX - Medium High Contrast'
+- exposure 0, gamma 1
+CYCLES: GPU OPTIX, samples 256, adaptive, denoise ON
+- max_bounces 8, transmission 8, transparent 8, caustics OFF, clamp_indirect 10
+LIGHT PATH: bo den thua, dung light tree ON

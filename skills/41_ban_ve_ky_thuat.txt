@@ -1,0 +1,33 @@
+# SKILL 41: BAN VE KY THUAT → BLENDER 3D
+
+## A. TAO DXF (AutoCAD text format)
+Claude co the xuat file DXF bang Python (ezdxf library)
+Hoac dung Blender: File > Export > DXF (can addon)
+
+## B. NOI DUNG BAN VE
+1. MAT BANG TANG 1: tuong, cua, cau thang, noi that co ban
+2. MAT BANG TANG 2: phong ngu, WC, ban cong
+3. MAT DUNG TRUOC: kich thuoc cao, mai, tum
+4. MAT CAT A-A: cat ngang nha, thay cau thang + tang
+
+## C. KICH THUOC CHUAN (nha 9x10)
+- Tong: 9m × 10m
+- Tang 1: cao 3.3m (san → tran)
+- Tang 2: cao 3.0m
+- Tum: cao 2.4m
+- Tuong: day 0.2m (tuong bao), 0.1m (tuong ngan)
+- Cua chinh: 1.2m × 2.4m
+- Cua phong: 0.9m × 2.1m
+- Cau thang: rong 1.0m, bac 0.175m cao × 0.28m sau
+
+## D. CHUYEN DXF SANG BLENDER
+1. Blender > File > Import > DXF (can addon "Import DXF")
+2. Hoac: Claude doc DXF → tao object theo toa do
+3. Scale: 1 DXF unit = 1m (kiem tra khi import)
+
+## E. WORKFLOW CHUAN
+1. Xuat DXF → mo trong LibreCAD (mien phi) → duyet
+2. Sua kich thuoc neu can
+3. Dua DXF + thong so cho Claude
+4. Claude dung 3D theo DXF (chinh xac tung mm)
+5. Render

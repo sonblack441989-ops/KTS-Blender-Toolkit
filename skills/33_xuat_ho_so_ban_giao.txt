@@ -1,0 +1,9 @@
+# SKILL 33: XUAT HO SO BAN GIAO (dong goi thanh pham cho khach)
+Sau khi render final:
+1. Tao thu muc F:\Projects\<ten>\ban_giao\{anh,video,ho_so}
+2. Copy anh final + video vao ban_giao\
+3. Contact sheet: ffmpeg -i render_%02d.png -filter_complex tile=2x3 ban_giao\board.png
+4. Ho_so gom: du_toan (29), bang phong thuy + diem /10 (30/31), thong so ket cau/MEP (26/27),
+   ghi chu phap ly (28), README (thong so may, engine, samples, do phan giai)
+5. Nen zip ban_giao_<ten>_<ngay>.zip
+6. Bao duong dan zip cho user.

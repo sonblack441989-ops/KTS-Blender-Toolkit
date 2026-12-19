@@ -1,0 +1,31 @@
+# SKILL 37: ANH SANG CHUYEN NGHIEP (IES + HDRI cao cap)
+IES LIGHT (den that tu nha san xuat):
+- Tai file IES: ieslibrary.com (mien phi)
+- Blender: Add Light > IES > chon file
+- Vi tri:
+  + Den downlight: IES spot, energy 500-1000, goc 30-45°
+  + Den wall sconce: IES wall wash, energy 200-400
+  + Den trang tri: IES decorative, energy 100-200
+
+HDRI CAO CAP (8K+):
+- Poly Haven: tai HDRI 4K-8K (khong phai 1K)
+- HDRi Skies: hdriskies.com (tra phi $20-50)
+- Vi tri: World > Environment Texture > chon HDRI
+- Strength: 0.8-1.2 (khong qua sang)
+- Rotation: xoay de anh sang tu nhien
+
+ANH SANG TU NHIEN:
+- Sun lamp: energy 3-5, angle 0.5°, goc 45-60°
+- Sky texture: Nishita (Blender 5.3+), turbidity 2-3 (troi trong)
+- Cloud: texture noise trong World shader
+
+ANH SANG NOI THAT:
+- Den LED am: 2700-3000K (mau vang nhat)
+- Den LED trung tinh: 4000K (mau trang)
+- Den LED lanh: 5000-6500K (mau xanh nhat, it dung)
+- Mix mau: phong khach am, bep trung tinh, phong ngu am
+
+LUU Y GTX1650:
+- IES light nang hon POINT light → gioi han 8-10 den IES/scene
+- HDRI 8K ton VRAM → chi dung 4K cho GTX1650
+- Render samples 256 (khong the 512+)

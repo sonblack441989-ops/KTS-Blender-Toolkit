@@ -1,0 +1,8 @@
+# SKILL 21: NUOC BE BOI (that + nhe GPU)
+BE: boolean khoi chu nhat (vd 6x3x1.5), thanh be tile xanh, coping da.
+NUOC:
+- Mat nuoc plane: Transmission=1, IOR 1.33, Roughness 0.0, tint xanh nhat.
+- Volume Absorption nhe (mau xanh, density 0.1) cho do sau.
+- CAUSTICS GIA (nhe GTX1650): dung texture caustics (assets\textures) chieu len day be qua light/projector, KHONG bat refractive caustics that.
+- Den underwater + LED vien be.
+PHU KIEN: thang inox, ghe nghi, du che, cay quanh be (skill 22).

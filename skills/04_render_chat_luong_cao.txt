@@ -1,0 +1,34 @@
+# SKILL: RENDER CHAT LUONG CAO
+# Cach dung: Dan vao Claude sau khi ve xong
+
+Thiet lap va render chat luong cao cho du an nha9x10.
+
+CAI DAT:
+- Engine: CYCLES
+- Device: GPU
+- Samples: 512 (preview 128, final 512)
+- Denoise: OptiX
+- Do phan giai: 2560x1440 (2K)
+- Color depth: 16-bit
+- File format: PNG
+
+ANH TINH (toi thieu 6 goc):
+1. Mat tien (camera ngoai, nhin vao)
+2. Mat hau
+3. Phoi canh goc 45 do (2 anh)
+4. Noi that phong khach
+5. Noi that phong ngu
+6. Tren cao (bird eye)
+
+VIDEO FLYTHROUGH:
+- Do dai: 15 giay (450 frames @ 30fps)
+- Duong bay: Vong tron quanh nha, cao 8m
+- Camera: 35mm
+- Output: MP4 H.264, 12Mbps
+
+LUU TRU:
+- Anh: F:\Projects\Nha9x10\render\
+- Video: F:\Projects\Nha9x10\video\
+- Backup: H:\Backup\Nha9x10\
+
+Chay script: exec(open(r"F:\Projects\Nha9x10\auto_render.py").read())

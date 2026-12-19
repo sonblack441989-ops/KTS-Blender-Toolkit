@@ -1,0 +1,17 @@
+# SKILL 10: VAT LIEU PBR PHOTOREAL (QUYET DINH "NHU THAT")
+Nguyen tac: MOI vat lieu phai co BaseColor + Roughness + Normal/Bump (tu texture that trong assets\textures).
+Neu chua co texture → dung procedural NOI (noise+bump) nhung ghi ro "can tai texture that de dat nhu that".
+CONG THUC NODE (Principled BSDF):
+- Texture Coordinate → Mapping → cac map Image Texture
+- BaseColor → Base Color; Roughness(map) → Roughness; Normal(map)→Normal Map node→Normal
+- Kim loai: Metallic=1, Roughness 0.2-0.4
+- Kinh: Transmission=1, Roughness 0.0, IOR 1.45
+- Go: Roughness 0.4-0.6, them anisotropic 0.3
+- Be tong/son: Roughness 0.7-0.9, bump nhe
+THU VIEN MAU CHUAN:
+  Go soi nau (0.35,0.22,0.12) r0.5 | Go oc cho (0.45,0.3,0.18) r0.45
+  Da marble trang (0.9,0.9,0.92) r0.1 | Granit den (0.05,0.05,0.06) r0.2
+  Be tong (0.5,0.5,0.5) r0.8 | Gach men (0.85,0.85,0.85) r0.15
+  Inox (0.8,0.8,0.8) metal1 r0.25 | Nhôm to ong (0.75,0.76,0.78) metal1 r0.3
+  Vai bo (0.7,0.65,0.6) r0.9 | Son trang kem (0.92,0.9,0.86) r0.85
+UV: smart_uv_project cho object moi; scale texture theo kich thuoc that (1m=1 tile).

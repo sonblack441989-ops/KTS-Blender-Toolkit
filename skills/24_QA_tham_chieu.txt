@@ -1,0 +1,14 @@
+# SKILL 24: QA CHAT LUONG THAM CHIEU (dat hoac hon anh mau)
+CHECKLIST BAT BUOC truoc khi giao anh/video:
+[ ] Do phan giai >=1920x1080 (2K neu VRAM cho phep, dung tile)
+[ ] Samples 256 + OPTIX denoise, clamp_indirect 10 (het fireflies)
+[ ] AgX Medium High Contrast; exposure can bang
+[ ] Thang dung (2-point perspective), bo cuc thirds
+[ ] San BONG phan chieu thay ro (anh B)
+[ ] LED cove + ray + downlight thay ro (anh B)
+[ ] Mép sàn đen + noi that day du 2 tang (anh A)
+[ ] Cay + nguoi + xe + be boi (neu de bai co)
+[ ] Nuoc that + caustics gia (neu co be)
+[ ] Bloom + vignette NHE, khong over
+[ ] DOF nhe cho anh san pham/noi that can chieu sau
+VONG LAP: render → so sanh anh mau → chinh (anh sang/vat lieu/camera) → render lai → dat moi giao.

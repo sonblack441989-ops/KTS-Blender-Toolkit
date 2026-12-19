@@ -1,0 +1,13 @@
+# SKILL: TU DONG LUU + BACKUP
+# Cach dung: Dan vao Claude o dau moi phien lam viec
+
+Thiet lap tu dong luu + backup cho du an nha9x10.
+
+SCRIPT PYTHON (chay 1 lan dau phien):
+exec(open(r"F:\Projects\Nha9x10\auto_save.py").read())
+
+YEU CAU:
+- Moi giai doan xong: goi save_all()
+- Truoc khi render: goi save_all()
+- Sau khi render: goi save_all()
+- TUYET DOI khong luu vao o C

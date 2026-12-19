@@ -1,0 +1,35 @@
+# SKILL 36: HAU KY BLENDER COMPOSITOR (dat 70% anh mau)
+SETUP COMPOSITOR DUNG (Blender 5.3+):
+1. Bật Use Nodes: Render Properties > View > Use Nodes
+2. Tao node chain:
+   Render Layers → Glare (Fog Glow, threshold 0.8, size Medium)
+                → Color Balance (lift/gamma/gain)
+                → Lens Distortion (0.01)
+                → Vignette (Ellipse Mask + Blur + ValToRGB + Mix)
+                → Composite + File Output
+
+NODE CHI TIET:
+- Glare: chi bat cho den LED/emission (khong over)
+- Color Balance:
+  + Lift: (0.02, 0.02, 0.03) → tang chieu sau
+  + Gamma: (1.0, 1.0, 1.05) → am hon
+  + Gain: (1.05, 1.02, 0.98) → sang nhe
+- Vignette:
+  + Ellipse Mask: width 0.6, height 0.6
+  + Blur: size_x=300, size_y=300
+  + ValToRGB: trai (0.15,0.15,0.15,1), phai (1,1,1,1)
+  + Mix: blend=MIX, fac=0.3
+
+COLOR MANAGEMENT:
+- View Transform: AgX
+- Look: AgX - Medium High Contrast
+- Exposure: 0 (khong tang/giam)
+
+XUAT FILE:
+- Anh: PNG 16-bit (khong nen mat chat luong)
+- Video: MP4 H264, crf 18 (chat luong cao)
+- Resolution: 1920x1080 (max cho GTX1650)
+
+HOC THEM:
+- Photoshop: Levels, Curves, Color Balance (15 phut/video)
+- Hoac AI: Topaz Photo AI (tang net tu dong)

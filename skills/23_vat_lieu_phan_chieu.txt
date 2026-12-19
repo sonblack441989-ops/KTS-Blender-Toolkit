@@ -1,0 +1,8 @@
+# SKILL 23: VAT LIEU PHAN CHIEU GUONG (san bong anh A+B)
+SAN GACH BONG: BaseColor xam/trang, Roughness 0.03-0.08, Specular 0.6, them noise roughness cuc nhe (0.02) de tranh "nhua".
+MARBLE: base van da + rough 0.1 + clearcoat 0.3.
+KINH CUA: Transmission 1, IOR 1.45, rough 0.
+GUONG THAT: metallic 1 rough 0 (guong soi) hoac glass+silver backing.
+KIM LOAI DEN (khung cua/quat): metallic 1 rough 0.4 mau (0.02).
+CYCLES: glossy bounces 6-8, transmission 8, denoise OPTIX.
+KET QUA: san phan chieu cua + LED + quat nhu anh B; marble phan chieu nhe nhu anh A.

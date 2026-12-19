@@ -1,0 +1,8 @@
+# SKILL 14: CAMERA & BO CUC (ARCHVIZ PHOTOGRAPHY)
+NGOAI THAT: lens 35-50mm, 2-point perspective (giu thang dung), cao mat 1.5-1.7m
+NOI THAT: lens 20-28mm (goc rong), cao 1.2-1.5m, tranh meo bien
+SAN PHAM: lens 85-100mm, DOF f/2.8-4 (xoa phong nen)
+BO CUC: rule of thirds, leading lines, khung tien canh (cay/nguoi) tao chieu sau
+TRACK_TO target vao diem nhan; shift_y de chinh thang dung
+DANH SACH GOC CHUAN: mat tien, hau, 2 phoi canh, bird-eye, noi that tung phong, chi tiet vat lieu
+DOF: bat cho anh san pham/noi that can chieu sau; tat cho toan canh

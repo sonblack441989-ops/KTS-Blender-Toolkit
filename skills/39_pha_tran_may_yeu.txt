@@ -1,0 +1,32 @@
+# SKILL 39: PHA TRAN MAY YEU (upscale + cloud render) - TANG % CUOI CUNG
+Van de: GTX1650 4GB khong render noi 4K/512 samples duoc.
+Giai phap: RENDER NHAN (720p/128) -> LAM NET len 4K bang ffmpeg/AI.
+
+## A. UPSCALE + DENOISE + SHARPEN (ffmpeg, chay ngay, mien phi)
+Cong thuc: scale lanczos 2x + hqdn3d (sach noise) + unsharp (net) + eq (tuong phan)
+Lenh: F:\Projects\Nha9x10\enhance_all.ps1 (duyet render\*.png -> render\enhanced\)
+Ket qua: anh 2560x1440 net hon, it noise, mau day hon.
+
+## B. AI UPSCALE (chat luong cao hon ffmpeg)
+- Topaz Gigapixel AI (tra phi, tot nhat)
+- Real-ESRGAN (mien phi, portable): tai ve -> chay lenh:
+  realesrgan-ncnn-vulkan -i in.png -o out.png -s 2 -n realesrgan-x4plus
+- Hoac dung online: upscayl.org (open source)
+
+## C. CLOUD RENDER MIEEN PHI (pha tran VRAM hoan toan)
+- SheepIt Render Farm (sheepit-renderfarm.com): MIEN PHI, dung GPU cong dong
+  + Dang ky -> cai client -> submit file .blend -> cho ket qua 4K/512 samples
+  + LUU Y: asset phai duong dan tuong doi (relative), khong o C
+- Blender Cloud (tra phi ~$11/thang): chinh thuc, on dinh
+- Ket qua: anh chat luong nhu may 3080/4090 ma khong can doi may
+
+## D. THU TU CHUAN (dat 70-80%)
+1. Render local 1280x720, 128 samples (nhan, 3-5 phut)
+2. enhance_all.ps1 -> upscale 2560x1440 sach + net
+3. Neu can 4K that: submit SheepIt -> render 4K/256 samples
+4. Hau ky color (skill 36) -> xuat PNG 16-bit
+
+## E. LUU Y
+- ffmpeg phai co trong PATH hoac F:\ffmpeg\bin\
+- Cloud render: kiem tra dung luong file < 2GB (GTX1650 khong can render nang nua)
+- Khong render 512+ samples local (tran VRAM) -> dung cloud

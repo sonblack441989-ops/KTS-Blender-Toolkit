@@ -1,0 +1,8 @@
+﻿*.blend
+*.png
+*.jpg
+*.mp4
+*.exr
+*.hdr
+*.zip
+__pycache__/

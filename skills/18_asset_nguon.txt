@@ -1,0 +1,13 @@
+# SKILL 18: NGUON ASSET THAT (tai 1 lan, dung mai mai)
+NGUON MIEN PHI CC0:
+- Poly Haven (polyhaven.com): HDRI + texture PBR + model → tai ve assets\
+- ambientCG.com: texture PBR
+- BlenderKit (addon co san Blender): model/asset free tier
+- Sketchfab (loc CC): model
+THU MUC: F:\Projects\Nha9x10\assets\{hdri,textures,models}
+CACH IMPORT:
+- HDRI: World → Environment Texture → chon file .hdr/.exr
+- Texture: Image Texture → chon folder map (basecolor/rough/normal)
+- Model: File → Append/Import (.blend/.glb/.fbx)
+QUET ASSET: liet ke file trong assets\ de biet co gi truoc khi dung
+NEU TRONG: bao user tai toi thieu: 1 HDRI sky + 1 HDRI interior + texture go/da/be tong/grass + 2 cay + 1 bo den

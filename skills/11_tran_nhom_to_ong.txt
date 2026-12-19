@@ -1,0 +1,14 @@
+# SKILL 11: TRAN NHOM TO ONG / TRAN NHOM THANH / CLIP-IN
+Tham so: loai (to ong hex / thanh linear / clip-in 600x600), kich thuoc o, mau, do cao tran.
+TO ONG HEX:
+- Tao 1 hex prism (6 canh, ban kinh 0.05-0.15m, cao 0.05-0.3m)
+- Array modifier 2 chieu (offset hex: x=1.5*r, y=1.732*r) phu kin tran
+- Hoac dung texture alpha hexagon tren plane (nhe hon cho GTX1650)
+THANH LINEAR (baffle):
+- Array thanh nhom doc (rong 0.05, cao 0.1-0.3, khoang cach 0.1)
+CLIP-IN 600x600:
+- Grid plane 0.6x0.6, bevel nhe, khe 0.005
+VAT LIEU: nhom metal1 r0.3, anisotropic 0.6 (dung skill 10)
+ANH SANG: LED am tran / LED dai gian tiep (skill 13)
+CAMERA: goc ngua nhin tran (lens 24mm) + goc toan canh
+LUU Y GTX1650: uu tien alpha-texture hex hon array nghin object (tran VRAM).

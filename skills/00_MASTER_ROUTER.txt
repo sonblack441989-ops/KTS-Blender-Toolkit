@@ -1,0 +1,26 @@
+# SKILL 00: MASTER ROUTER - DIEU PHOI 99% DU AN
+Doc de bai cua user, phan loai va chay dung pipeline. KHONG hoi lai.
+PHAN LOAI:
+- "nha o / nha pho / biet thu" → pipeline NHA
+- "ca phe / cafe / quan / showroom / shop" → pipeline CAFE
+- "noi that / phong khach / ngu / bep" → pipeline NOI THAT
+- "tran / tran nhom / to ong / thach cao" → pipeline TRAN
+- "vach tho / ban tho / phong tho" → pipeline VACH THO
+- "render / anh san pham / video" → pipeline RENDER
+PIPELINE CHUAN (thu tu):
+1. 01 khoi tao (neu du an moi)
+2. 02 vo nha (neu can xay tho)
+3. 10 vat lieu PBR (LUON LUON - quyet dinh do that)
+4. 13 anh sang HDRI + AgX (LUON LUON)
+5. 14 camera bocuc (LUON LUON)
+6. 15 ngoai canh that (neu co ngoai that)
+7. Skill chuyen biet: 09 (cafe) / 11 (tran) / 12 (vach tho) / 06 (noi that)
+8. 08 phong thuy (neu nha o hoac vach tho)
+9. 16 render san pham + video
+10. 17 hau ky
+MOI BUOC xong: exec(open(r"F:\Projects\Nha9x10\auto_save.py").read())
+LUU Y: GTX 1650 4GB → samples<=256, <=1920x1080, OPTIX denoise.
+Asset that: doc thu muc F:\Projects\Nha9x10\assets\ (hdri/textures/models) truoc khi dung.
+
+BO SUNG: sau pipeline chuan, chay them 26(ket cau)→27(MEP)→28(phap ly)→29(du toan). Cham diem phong thuy /10 theo 30_master_KTS_goc (B1-B5). Neu thieu nam sinh/huong dat: HOI TRUOC khi dung.
+

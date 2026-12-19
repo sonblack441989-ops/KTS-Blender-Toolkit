@@ -1,0 +1,11 @@
+# SKILL 20: LED NOI THAT PHOTOREAL (tai tao anh mau B)
+TRAN:
+- Giat cap / tray lom: tao tray trần lõm, vien bo cong.
+- LED day trang: emission strip (strength 8-15) trong ray DEN (metal den) chay doc tran.
+- LED hat vien AM (3000K): emission strip quanh chu vi tran (strength 3-6).
+- Downlight: dia emission nho + SPOT light huong xuong, 4000K.
+- Quat tran den: model (canh + than + chup den), metal den.
+TUONG: trang rough 0.9. CUA: khung DEN metal, kinh transmission.
+SAN: gach bong (skill 23) de phan chieu cua + LED nhu anh B.
+ANH SANG NEN: HDRI ngay qua cua (skill 13) + can bang LED am.
+COLOR: AgX Medium High Contrast, exposure +0.3, bloom nhe.

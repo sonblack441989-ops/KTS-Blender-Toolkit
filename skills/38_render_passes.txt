@@ -1,0 +1,32 @@
+# SKILL 38: RENDER PASSES + GOP LOP (nhu chuyen gia)
+RENDER PASSES (tach lop de hau ky):
+1. View Layer Properties > bat cac pass:
+   - Combined (anh cuoi)
+   - Diffuse Color (mau vat lieu)
+   - Glossy Color (phan quang)
+   - Transmission Color (trong suot)
+   - Emission (den/phat sang)
+   - Shadow (bong)
+   - Ambient Occlusion (chi tiet goc)
+   - Z (do sau)
+
+2. Xuat EXR multilayer:
+   - Render Properties > Output > EXR Multilayer
+   - File Output node: chon thu muc render\
+
+GOP LOP TRONG PHOTOSHOP (hoac GIMP mien phi):
+1. Mo file EXR > tat ca lop tu dong tach
+2. Chinh sua tung lop:
+   - Tang/giam do sang bong (Shadow pass)
+   - Tang mau sac (Diffuse pass)
+   - Tang do net (AO pass)
+3. Xuat PNG cuoi cung
+
+ALTERNATIVE (khong co Photoshop):
+- Dung Blender Compositor (skill 36) de xu ly ngay trong Blender
+- Chat luong thap hon Photoshop 20-30%, nhung van OK cho 60-70% anh mau
+
+TIET KIEM THOI GIAN:
+- Render thu: 128 samples, 1280x720 (3-5 phut/anh)
+- Render final: 256 samples, 1920x1080 (10-15 phut/anh)
+- Khong render 512+ samples (GTX1650 khong du VRAM)

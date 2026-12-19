@@ -1,0 +1,13 @@
+# SKILL 12: VACH THO / BAN THO / PHONG THO
+Tham so: kich thuoc vach, phong cach (go CNC / da / son), co den nen khong.
+VACH:
+- Tam nen (go/da) + hoa tiet CNC (array slat go doc/ngang, hoac boolean pattern)
+- LED halo backlight (emission strip sau vach)
+- O tho: ke than tai / tuong Phat / bai vi
+BAN THO:
+- Ban go cao 0.8-1.27m (theo thuoc lo), bat huong
+- Do tho: binh huong, den dau, mam bong, chuong
+PHONG THUY: GOI skill 08 de dat huong ban tho (huong tot, vi tri trang nghiem, tren tum/cao)
+VAT LIEU: go quy (oc cho/go huong) r0.4 + dong/inox metal (skill 10)
+ANH SANG: am 2700-3000K, den nen halo, tranh sang choi (skill 13)
+CAMERA: goc thang dien + goc 45 do
